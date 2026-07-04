@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi 👋, I'm Harika Turlapati
 
-<!--
-**Harikacode/Harikacode** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech Computer Science (Cyber Security)
 
-Here are some ideas to get you started:
+## About Me
+- 🌱 Learning Python and Artificial Intelligence
+- 💻 Interested in Software Development
+- 🔒 Basic knowledge of Cyber Security
+- 🚀 Looking for Software Developer opportunities
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technical Skills
+- Python
+- C
+- HTML
+- CSS
+- JavaScript
+- Microsoft Excel
+
+## Current Project
+- File Integrity Monitoring System
+
+## Goals
+- Become a Python Developer
+- Learn AI & Machine Learning
+- Build real-world projects
+
+## Connect with Me
+Email: harikaturlapati12@email.com
